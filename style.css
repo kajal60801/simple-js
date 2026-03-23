@@ -1,0 +1,23 @@
+/* .dark{
+    background-color:black;
+    color:white;
+}
+.light{
+    background-color: white;
+    color: black;
+} */
+
+/* create a para have some class and css properties, now create the new class in css and try to append this class in p tag  */
+
+.content{
+    color:yellow;
+}
+.newclass{
+    background-color: black;
+}
+
+.box{
+    height: 500px;
+    width:500px;
+    background-color: bisque;
+}
